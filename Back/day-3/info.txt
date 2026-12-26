@@ -1,0 +1,4 @@
+Today's learning are Express.js for backend MVC (Model-View-Controller)
+Routing
+Middleware
+Templating
