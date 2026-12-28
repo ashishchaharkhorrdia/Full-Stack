@@ -1,0 +1,27 @@
+Bootstrap and React-Bootstrap setup
+==================================
+
+Run these commands from the repository root:
+
+    cd Front/name
+    npm install bootstrap react-bootstrap
+
+Global Bootstrap CSS
+--------------------
+
+Add the stylesheet import to src/index.js. || src/main.jsx This applies Bootstrap styles throughout
+the React app:
+
+    import 'bootstrap/dist/css/bootstrap.min.css';
+    import 'bootstrap/dist/js/bootstrap.bundle.min.js';
+
+
+Font Awesome Icon
+  1. npm i --save @fortawesome/fontawesome-svg-core
+  
+  2.npm i --save @fortawesome/free-solid-svg-icons
+    npm i --save @fortawesome/free-regular-svg-icons
+    npm i --save @fortawesome/free-brands-svg-icons
+
+  3. npm i --save @fortawesome/react-fontawesome@latest
+  
