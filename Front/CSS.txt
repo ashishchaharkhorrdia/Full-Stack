@@ -25,3 +25,21 @@ Font Awesome Icon
 
   3. npm i --save @fortawesome/react-fontawesome@latest
   
+Tailwind CSS Installation
+  1. npm install tailwindcss @tailwindcss/vite
+  npm install -D tailwindcss
+  
+  2.Create a file in that folder name as vite.config.js and then pase this code
+        import { defineConfig } from 'vite'
+      import react from '@vitejs/plugin-react'
+      import tailwindcss from '@tailwindcss/vite'
+
+      export default defineConfig({
+        plugins: [
+          react(),
+          tailwindcss(),
+        ],
+      })
+  3. in index.css file add  this line
+   @import "tailwindcss";
+
