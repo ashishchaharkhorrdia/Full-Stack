@@ -1,5 +1,6 @@
 <div>
 <img src="logo.png" width="140">
+<img src="logo.svg" width="140">
 </div>
 
 # Full-Stack Learning Repository
